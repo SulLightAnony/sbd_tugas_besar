@@ -1,0 +1,20 @@
+{
+  "name": "db-akademik-kelas-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Sistem Manajemen Akademik Tingkat Kelas (db_akademik_kelas) using Express and node-postgres (NO ORM).",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "verify-db": "node scripts/verify_db.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
